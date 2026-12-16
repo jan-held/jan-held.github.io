@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Jan Held</title>
+    <meta name="author" content="Jan Held">
+    <meta name="description" content="Jan Held — Member of Technical Staff at SpAItial AI working on 3D worlds, differentiable rendering, and novel view synthesis.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta property="og:title" content="Jan Held">
+    <meta property="og:description" content="Member of Technical Staff at SpAItial AI working on 3D worlds, differentiable rendering, and novel view synthesis.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.janheld.com/">
+    <meta property="og:image" content="https://www.janheld.com/images/JanHeld.jpg">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:site" content="@janheld14">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  </head>
+
+  <body>
+    <main class="page">
+      <header class="bio">
+        <div class="bio-text">
+          <h1 class="name">Jan Held</h1>
+          <p>
+            I'm a member of technical staff at <a href="https://www.spaitial.ai/">SpAItial AI</a> in Munich, where I build 3D worlds.
+          </p>
+          <p>
+            I did my PhD in computer vision at the <a href="https://www.uliege.be/">University of Liège</a>, advised by Marc Van Droogenbroeck and Anthony Cioppa, working on 3D understanding and novel view synthesis.
+            During my PhD I was a visiting researcher with <a href="https://theialab.ca/">Andrea Tagliasacchi</a> at <a href="https://www.sfu.ca/">Simon Fraser University</a> and with Bernard Ghanem at <a href="https://www.kaust.edu.sa/">KAUST</a>.
+          </p>
+          <p class="bio-links">
+            <a href="mailto:jan@spaitial.ai">Email</a> &nbsp;/&nbsp;
+            <a href="JanHeld-CV.pdf">CV</a> &nbsp;/&nbsp;
+            <a href="https://scholar.google.com/citations?user=Z0nJ5LwAAAAJ&amp;hl=en">Scholar</a> &nbsp;/&nbsp;
+            <a href="https://x.com/janheld14">Twitter</a> &nbsp;/&nbsp;
+            <a href="https://www.linkedin.com/in/heldjan/">LinkedIn</a> &nbsp;/&nbsp;
+            <a href="https://github.com/heldJan">GitHub</a>
+          </p>
+        </div>
+        <div class="bio-photo">
+          <a href="images/JanHeld.jpg"><img src="images/JanHeld.jpg" alt="Jan Held" width="405" height="405"></a>
+        </div>
+      </header>
+
+      <section class="section-header">
+        <h2>Research</h2>
+        <p>
+          I'm interested in differentiable rendering, novel view synthesis, and 3D reconstruction. Much of my work is about finding radiance-field representations that plug straight into traditional graphics pipelines, from convexes and triangles to fully connected opaque meshes. Some papers are <span class="highlight">highlighted</span>.
+        </p>
+      </section>
+
+      <section class="papers">
+      <article class="paper highlighted">
+        <div class="paper-media">
+          <div class="one">
+            <div class="two">
+              <video muted loop playsinline preload="none">
+                <source src="images/meshsplatting.mp4" type="video/mp4">
+              </video>
+            </div>
+            <img src="images/meshsplatting.jpg" alt="MeshSplatting" width="160" height="160">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://meshsplatting.github.io/" class="papertitle">MeshSplatting: Differentiable Rendering with Opaque Meshes</a>
+          <div class="paper-authors"><strong>Jan Held</strong>, Sanghyun Son, Renaud Vandeghen, Daniel Rebain, Matheus Gadelha, Yi Zhou, Anthony Cioppa, Ming C. Lin, Marc Van Droogenbroeck, Andrea Tagliasacchi</div>
+          <div class="paper-venue"><em>CVPR</em>, 2026 &nbsp;<strong class="award">(Oral Presentation)</strong></div>
+          <div class="paper-links"><a href="https://meshsplatting.github.io/">project page</a> / <a href="https://meshsplatting.github.io/viewer">viewer</a> / <a href="https://arxiv.org/abs/2512.06818">arXiv</a> / <a href="https://github.com/meshsplatting/mesh-splatting">code</a></div>
+          <p class="paper-desc">Optimizing a connected, opaque triangle mesh end-to-end yields scenes that drop straight into game engines, with support for physics, collisions, and walking through the reconstruction.</p>
+        </div>
+      </article>
+
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <div class="two">
+              <img src="images/nexels_after.jpg" alt="" width="160" height="160">
+            </div>
+            <img src="images/nexels_before.jpg" alt="Nexels" width="160" height="160">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://lessvrong.com/cs/nexels/" class="papertitle">Nexels: Neurally-Textured Surfels for Real-Time View Synthesis with Sparse Geometries</a>
+          <div class="paper-authors">Victor Rong*, <strong>Jan Held*</strong>, Victor Chu, Daniel Rebain, Marc Van Droogenbroeck, Kiriakos N. Kutulakos, Andrea Tagliasacchi, David B. Lindell</div>
+          <div class="paper-venue"><em>ECCV</em>, 2026</div>
+          <div class="paper-links"><a href="https://lessvrong.com/cs/nexels/">project page</a> / <a href="https://arxiv.org/abs/2512.13796">arXiv</a> / <a href="https://github.com/victor-rong/nexels">code</a></div>
+          <p class="paper-desc">Decoupling geometry (surfels) from appearance (a shared neural texture field) matches 3DGS quality with an order of magnitude fewer primitives.</p>
+        </div>
+      </article>
+
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <div class="two">
+              <video muted loop playsinline preload="none">
+                <source src="images/trianglesplatting2.mp4" type="video/mp4">
+              </video>
+            </div>
+            <img src="images/trianglesplatting2.jpg" alt="Triangle Splatting+" width="160" height="160">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://trianglesplatting2.github.io/trianglesplatting2/" class="papertitle">Triangle Splatting+: Differentiable Rendering with Opaque Triangles</a>
+          <div class="paper-authors"><strong>Jan Held</strong>, Renaud Vandeghen, Sanghyun Son, Daniel Rebain, Matheus Gadelha, Yi Zhou, Ming C. Lin, Marc Van Droogenbroeck, Andrea Tagliasacchi</div>
+          <div class="paper-venue"><em>arXiv</em>, 2025</div>
+          <div class="paper-links"><a href="https://trianglesplatting2.github.io/trianglesplatting2/">project page</a> / <a href="https://arxiv.org/abs/2509.25122">arXiv</a> / <a href="https://github.com/trianglesplatting2/triangle-splatting2">code</a></div>
+          <p class="paper-desc">Shared vertices and a training schedule that converges to fully opaque triangles give a representation usable in any graphics engine without post-processing.</p>
+        </div>
+      </article>
+
+      <article class="paper highlighted">
+        <div class="paper-media">
+          <div class="one">
+            <div class="two">
+              <video muted loop playsinline preload="none">
+                <source src="images/trianglesplatting.mp4" type="video/mp4">
+              </video>
+            </div>
+            <img src="images/trianglesplatting.jpg" alt="Triangle Splatting" width="160" height="160">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://trianglesplatting.github.io/" class="papertitle">Triangle Splatting for Real-Time Radiance Field Rendering</a>
+          <div class="paper-authors"><strong>Jan Held*</strong>, Renaud Vandeghen*, Adrien Deliège, Abdullah Hamdi, Daniel Rebain, Anthony Cioppa, Silvio Giancola, Andrea Vedaldi, Bernard Ghanem, Andrea Tagliasacchi, Marc Van Droogenbroeck</div>
+          <div class="paper-venue"><em>3DV</em>, 2026</div>
+          <div class="paper-links"><a href="https://trianglesplatting.github.io/">project page</a> / <a href="https://arxiv.org/abs/2505.19175">arXiv</a> / <a href="https://github.com/trianglesplatting/triangle-splatting">code</a> / <a href="https://www.youtube.com/watch?v=F0H3NAHP9r0">video</a></div>
+          <p class="paper-desc">Replacing Gaussians with the most classical graphics primitive, the triangle, gives a differentiable renderer whose output runs in standard game engines.</p>
+        </div>
+      </article>
+
+      <article class="paper highlighted">
+        <div class="paper-media">
+          <div class="one">
+            <div class="two">
+              <video muted loop playsinline preload="none">
+                <source src="images/convexsplatting.mp4" type="video/mp4">
+              </video>
+            </div>
+            <img src="images/convexsplatting.jpg" alt="3D Convex Splatting" width="160" height="160">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://convexsplatting.github.io/" class="papertitle">3D Convex Splatting: Radiance Field Rendering with 3D Smooth Convexes</a>
+          <div class="paper-authors"><strong>Jan Held*</strong>, Renaud Vandeghen*, Abdullah Hamdi*, Adrien Deliège, Anthony Cioppa, Silvio Giancola, Andrea Vedaldi, Bernard Ghanem, Marc Van Droogenbroeck</div>
+          <div class="paper-venue"><em>CVPR</em>, 2025 &nbsp;<strong class="award">(Highlight)</strong></div>
+          <div class="paper-links"><a href="https://convexsplatting.github.io/">project page</a> / <a href="https://arxiv.org/abs/2411.14974">arXiv</a> / <a href="https://github.com/convexsplatting/convex-splatting">code</a> / <a href="https://www.youtube.com/watch?v=5N3OFHH7lbU">video</a></div>
+          <p class="paper-desc">Smooth 3D convexes capture hard edges and flat surfaces with far fewer primitives than Gaussians.</p>
+        </div>
+      </article>
+
+      <article class="paper">
+        <div class="paper-media">
+          <img src="images/xvars.jpg" alt="X-VARS" width="160" height="160" loading="lazy">
+        </div>
+        <div class="paper-info">
+          <a href="https://arxiv.org/abs/2404.06332" class="papertitle">X-VARS: Introducing Explainability in Football Refereeing with Multi-Modal Large Language Models</a>
+          <div class="paper-authors"><strong>Jan Held</strong>, Hani Itani, Anthony Cioppa, Silvio Giancola, Bernard Ghanem, Marc Van Droogenbroeck</div>
+          <div class="paper-venue"><em>CVsports Workshop, CVPR</em>, 2024 &nbsp;<strong class="award">(Oral Presentation)</strong></div>
+          <div class="paper-links"><a href="https://arxiv.org/abs/2404.06332">arXiv</a> / <a href="https://github.com/heldJan/X-VARS">code</a></div>
+          <p class="paper-desc">A multi-modal LLM that classifies football fouls and explains its refereeing decisions in natural language.</p>
+        </div>
+      </article>
+
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <div class="two">
+              <video muted loop playsinline preload="none">
+                <source src="images/vars.mp4" type="video/mp4">
+              </video>
+            </div>
+            <img src="images/vars.jpg" alt="VARS" width="160" height="160" loading="lazy">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://arxiv.org/abs/2304.04617" class="papertitle">VARS: Video Assistant Referee System for Automated Soccer Decision Making from Multiple Views</a>
+          <div class="paper-authors"><strong>Jan Held*</strong>, Anthony Cioppa*, Silvio Giancola*, Abdullah Hamdi, Bernard Ghanem, Marc Van Droogenbroeck</div>
+          <div class="paper-venue"><em>CVsports Workshop, CVPR</em>, 2023</div>
+          <div class="paper-links"><a href="https://arxiv.org/abs/2304.04617">arXiv</a> / <a href="https://github.com/SoccerNet/sn-mvfoul">code</a></div>
+          <p class="paper-desc">A multi-view video dataset and model for automatically judging fouls and their severity, an AI take on the video assistant referee. Won the EVS prize for best master thesis.</p>
+        </div>
+      </article>
+      </section>
+
+      <section class="section-header">
+        <h2>Miscellanea</h2>
+      </section>
+
+      <section class="papers">
+      <div class="misc-row">
+        <div class="misc-badge">
+          <div class="colored-box" style="background-color: #fcb97d;">
+            <h2>Talks</h2>
+          </div>
+        </div>
+        <div class="misc-links">
+          <div>Oral presentation, MeshSplatting, CVPR 2026, Denver</div>
+          <div><a href="https://www.youtube.com/watch?v=Wgg6WbZYMf8">View Dependent podcast</a>: Triangle Splatting, Mesh Splatting &amp; radiance fields in traditional pipelines, 2026</div>
+          <div><a href="https://open.spotify.com/episode/2pch5VKbZ8gRI1FjiuWZZL">Sports AI podcast</a>: Digital refereeing, 2025</div>
+          <div>Speaker, 11th MathSport International Conference, Luxembourg, 2025</div>
+          <div>Oral presentation, X-VARS, CVsports Workshop at CVPR 2024, Seattle</div>
+          <div>TRAIL Doctoral School seminar on LLMs, UCLouvain, 2024</div>
+          <div>Spotlight, Rising Stars in AI Symposium, KAUST, 2024</div>
+          <div>Spotlight, VARS, CVsports Workshop at CVPR 2023, Vancouver</div>
+        </div>
+      </div>
+      <div class="misc-row">
+        <div class="misc-badge">
+          <div class="colored-box" style="background-color: #c6b89e;">
+            <h2>Awards</h2>
+          </div>
+        </div>
+        <div class="misc-links">
+          <div>Oral paper, CVPR 2026</div>
+          <div>Highlight paper, CVPR 2025</div>
+          <div>Oral paper, CVsports Workshop at CVPR 2024</div>
+          <div>Research Fellow grant, F.R.S.-FNRS, 2023</div>
+          <div>Prize for the best Master Thesis, EVS Broadcast Equipment &amp; University of Liège, 2023</div>
+        </div>
+      </div>
+      <div class="misc-row">
+        <div class="misc-badge">
+          <div class="colored-box" style="background-color: #aaba9e;">
+            <h2>Research Stays</h2>
+          </div>
+        </div>
+        <div class="misc-links">
+          <div>GRUVI Lab, Simon Fraser University, with Andrea Tagliasacchi, Jun–Dec 2025</div>
+          <div>IVUL, KAUST, with Bernard Ghanem, Oct 2024–Apr 2025</div>
+          <div>IVUL, KAUST, with Bernard Ghanem, Feb–Mar 2023</div>
+        </div>
+      </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>
+          Website template from <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron</a>.
+        </p>
+      </footer>
+    </main>
+
+    <script>
+      document.querySelectorAll('.paper').forEach(function(card) {
+        var thumb = card.querySelector('.one');
+        if (!thumb) return;
+        var video = thumb.querySelector('.two video');
+        if (video && window.matchMedia('(hover: hover)').matches) {
+          card.addEventListener('mouseenter', function() { video.play().catch(function() {}); });
+          card.addEventListener('mouseleave', function() { video.pause(); });
+        }
+        var moved = false;
+        thumb.addEventListener('touchstart', function() { moved = false; }, {passive: true});
+        thumb.addEventListener('touchmove', function() { moved = true; }, {passive: true});
+        thumb.addEventListener('touchend', function() {
+          if (moved) return;
+          var active = !card.classList.contains('hover-active');
+          document.querySelectorAll('.paper.hover-active').forEach(function(other) {
+            other.classList.remove('hover-active');
+            var ov = other.querySelector('.two video');
+            if (ov) ov.pause();
+          });
+          if (active) {
+            card.classList.add('hover-active');
+            if (video) video.play().catch(function() {});
+          }
+        }, {passive: true});
+      });
+    </script>
+  </body>
+</html>
