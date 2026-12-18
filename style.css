@@ -5,7 +5,7 @@
   --line: #ebebeb;
   --link: #3273dc;
   --award: #e0465c;
-  --highlight: #fffbe6;
+  --highlight: #ffffd0;
 }
 
 * { box-sizing: border-box; }
@@ -56,7 +56,8 @@ h2 { margin: 0 0 24px; color: var(--heading); font-size: 32px; font-weight: 600;
   align-items: start;
   padding: 14px 0;
 }
-.entry.highlighted { background: var(--highlight); margin: 0 -14px; padding: 14px; border-radius: 6px; }
+.entry.highlighted { background: var(--highlight); margin: 0 -14px; padding: 14px; border-radius: 4px; }
+.intro .hl { background: var(--highlight); padding: 0 3px; }
 
 .thumb { position: relative; width: 160px; height: 120px; overflow: hidden; border-radius: 2px; background: #f2f2f2; }
 .thumb img, .thumb video { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -68,7 +69,7 @@ h2 { margin: 0 0 24px; color: var(--heading); font-size: 32px; font-weight: 600;
 .authors { margin-top: 2px; }
 .authors b { color: var(--heading); font-weight: 600; }
 .venue { color: var(--muted); }
-.award { color: var(--award); font-size: 14px; margin-left: 6px; }
+.award { display: inline-block; margin-left: 8px; padding: 1px 8px; border-radius: 3px; background: #d40000; color: #fff; font-size: 13px; font-weight: 600; letter-spacing: 0.2px; vertical-align: 1px; }
 .desc { margin: 2px 0 0; }
 
 .buttons { display: flex; flex-wrap: wrap; margin-top: 8px; }
