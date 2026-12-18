@@ -39,7 +39,7 @@ p a:hover, .bio a:hover { color: var(--link); border-color: var(--link); }
 .icons { display: flex; justify-content: center; gap: 30px; margin: 22px 0 26px; font-size: 22px; color: var(--heading); }
 .icons a { display: inline-flex; align-items: center; height: 28px; }
 .icons .cv { font-weight: 700; font-size: 18px; letter-spacing: 0.5px; }
-.bio { text-align: justify; hyphens: auto; font-size: 17px; line-height: 1.7; margin: 0; }
+.bio { text-align: justify; font-size: 17px; line-height: 1.7; margin: 0; }
 .bio + .bio { margin-top: 12px; }
 .photo { display: flex; justify-content: center; }
 .photo img { width: 320px; height: auto; max-width: 100%; aspect-ratio: 1; border-radius: 50%; object-fit: cover; display: block; }
